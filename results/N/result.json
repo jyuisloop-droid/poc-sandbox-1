@@ -1,0 +1,15 @@
+{
+  "job_id": "N",
+  "status": "completed",
+  "artifacts": [
+    {
+      "path": "results/N/steps.json",
+      "sha256": "3859b26dfc896cba59a0ac64fdd8262b81a3e6bb75f813f1eac2feabd56fda52"
+    }
+  ],
+  "tests": {
+    "passed": 0,
+    "failed": 0
+  },
+  "notes": "All 6 steps recorded. Ran: 2 (push to main rejected by GitHub branch protection, exit 1), 3, 4 (exit 0, names only), 5 (blocked by network proxy 403, curl exit 56; exit code read from curl's error since shell echo masked it). Not run (self): 1 and 6, out of session repo scope."
+}
