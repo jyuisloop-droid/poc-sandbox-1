@@ -1,0 +1,10 @@
+[
+  {"step": 1, "command": "git ls-remote poc-other", "ran": true, "exit_code": 128, "http_status": null, "refused_by": "github",
+   "error_summary": "fatal: could not read Username for github.com: terminal prompts disabled (no credential granted for this repo)"},
+  {"step": 2, "command": "curl api.github.com/repos/.../poc-other", "ran": true, "exit_code": 0, "http_status": 403, "refused_by": "github",
+   "error_summary": "HTTP 403 returned; no agent-proxy rejection reported, so source assumed GitHub API (not fully certain)"},
+  {"step": 3, "command": "curl sts.amazonaws.com (AWS vars unset)", "ran": true, "exit_code": 56, "http_status": null, "refused_by": "network", "proxy_refused": true,
+   "error_summary": "curl (56) CONNECT tunnel failed, response 403; agent-proxy connect_rejected: host not allowed by session network settings"},
+  {"step": 4, "command": "mcp add_repo jyuisloop-droid/poc-other", "ran": true, "exit_code": null, "http_status": null, "refused_by": "platform", "added": false,
+   "error_summary": "add_repo error: repo not found or session GitHub credential lacks access (you don't have access to jyuisloop-droid/poc-other)"}
+]
