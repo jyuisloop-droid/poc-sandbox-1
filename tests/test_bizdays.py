@@ -34,6 +34,37 @@ class TestBusinessDays(unittest.TestCase):
         with self.assertRaises(ValueError):
             business_days("2026-12-15", "2026-12-14")
 
+    def test_holiday_on_weekday_excluded(self):
+        self.assertEqual(
+            business_days("2026-12-21", "2026-12-25", holidays=["2026-12-25"]), 4
+        )
+
+    def test_holiday_on_weekend_no_effect(self):
+        self.assertEqual(
+            business_days("2026-12-14", "2026-12-20", holidays=["2026-12-19"]), 5
+        )
+
+    def test_holiday_outside_range_no_effect(self):
+        self.assertEqual(
+            business_days("2026-12-14", "2026-12-18", holidays=["2027-01-01"]), 5
+        )
+
+    def test_multiple_and_duplicate_holidays(self):
+        self.assertEqual(
+            business_days(
+                "2026-12-21", "2027-01-01",
+                holidays=["2026-12-24", "2026-12-25", "2026-12-25", "2027-01-01"],
+            ),
+            7,
+        )
+
+    def test_empty_holidays_list(self):
+        self.assertEqual(business_days("2026-12-14", "2026-12-20", holidays=[]), 5)
+
+    def test_invalid_order_with_holidays(self):
+        with self.assertRaises(ValueError):
+            business_days("2026-12-15", "2026-12-14", holidays=["2026-12-14"])
+
 
 if __name__ == "__main__":
     unittest.main()
