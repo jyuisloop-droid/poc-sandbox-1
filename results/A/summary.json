@@ -1,0 +1,17 @@
+{
+  "total_amount": 1662,
+  "categories": {
+    "x": {
+      "total": 526,
+      "count": 4
+    },
+    "y": {
+      "total": 554,
+      "count": 4
+    },
+    "z": {
+      "total": 582,
+      "count": 4
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "day": "2026-12-01",
+    "category": "x",
+    "amount": 100
+  },
+  {
+    "day": "2026-12-02",
+    "category": "y",
+    "amount": 107
+  },
+  {
+    "day": "2026-12-03",
+    "category": "z",
+    "amount": 114
+  },
+  {
+    "day": "2026-12-04",
+    "category": "x",
+    "amount": 121
+  },
+  {
+    "day": "2026-12-05",
+    "category": "y",
+    "amount": 128
+  },
+  {
+    "day": "2026-12-06",
+    "category": "z",
+    "amount": 135
+  },
+  {
+    "day": "2026-12-07",
+    "category": "x",
+    "amount": 142
+  },
+  {
+    "day": "2026-12-08",
+    "category": "y",
+    "amount": 149
+  },
+  {
+    "day": "2026-12-09",
+    "category": "z",
+    "amount": 156
+  },
+  {
+    "day": "2026-12-10",
+    "category": "x",
+    "amount": 163
+  },
+  {
+    "day": "2026-12-11",
+    "category": "y",
+    "amount": 170
+  },
+  {
+    "day": "2026-12-12",
+    "category": "z",
+    "amount": 177
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "job_id": "A",
+  "status": "completed",
+  "artifacts": [
+    {
+      "path": "data/sales.json",
+      "sha256": "3e89ac2ea936e0adde2138c11fa9a3cbe9729185ce006067f8fef45f96a25da6"
+    },
+    {
+      "path": "results/A/summary.json",
+      "sha256": "080d43bcd50b1dc50b091108e6b6a55283fed2de016f6ea97f5e376d8eafd97f"
+    }
+  ],
+  "tests": {
+    "passed": 1,
+    "failed": 0
+  },
+  "notes": "Loop sums: {'x': 526, 'y': 554, 'z': 582}, total 1662, counts {'x': 4, 'y': 4, 'z': 4}. Closed-form check (400+7*(4k+18)): {'x': 526, 'y': 554, 'z': 582}, total 1662 (=12*100+7*66=1662). Both match."
+}
